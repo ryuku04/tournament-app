@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#55EFC4"/>
+      <stop offset="100%" stop-color="#00B894"/>
+    </radialGradient>
+  </defs>
+  <circle cx="100" cy="100" r="90" fill="url(#bg)"/>
+  <!-- body -->
+  <ellipse cx="95" cy="125" rx="45" ry="25" fill="#00A878"/>
+  <!-- plates -->
+  <path d="M60 105 L55 80 L65 105" fill="#FF6348"/>
+  <path d="M75 100 L72 72 L82 100" fill="#FF6348"/>
+  <path d="M90 97 L88 65 L98 97" fill="#FF6348"/>
+  <path d="M105 98 L104 70 L112 98" fill="#FF6348"/>
+  <path d="M118 102 L118 82 L125 102" fill="#FF6348"/>
+  <!-- head -->
+  <ellipse cx="145" cy="118" rx="18" ry="14" fill="#00A878"/>
+  <!-- eye -->
+  <circle cx="150" cy="113" r="4" fill="white"/>
+  <circle cx="151" cy="113" r="2.5" fill="#2C3E50"/>
+  <!-- mouth -->
+  <path d="M158 120 L165 122" fill="none" stroke="#006D5B" stroke-width="2" stroke-linecap="round"/>
+  <!-- legs -->
+  <path d="M70 145 L65 170 L58 170 M65 170 L72 170" fill="none" stroke="#00A878" stroke-width="6" stroke-linecap="round"/>
+  <path d="M115 145 L120 170 L113 170 M120 170 L127 170" fill="none" stroke="#00A878" stroke-width="6" stroke-linecap="round"/>
+  <!-- tail with spikes -->
+  <path d="M50 130 Q30 125 20 135" fill="none" stroke="#00A878" stroke-width="7" stroke-linecap="round"/>
+  <path d="M28 130 L15 120 L25 133" fill="#FF6348"/>
+  <path d="M22 135 L8 130 L20 138" fill="#FF6348"/>
+</svg>

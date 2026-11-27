@@ -1,0 +1,232 @@
+:root {
+  --battle-duration: 1.5s;
+}
+
+.battleScene {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
+  padding: 24px;
+}
+
+.arena {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  min-height: 280px;
+  width: 100%;
+  max-width: 700px;
+}
+
+.fighter {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  transition: transform 0.3s, opacity 0.5s;
+}
+
+.fighterImage {
+  --icon-size: 140px;
+  filter: drop-shadow(0 6px 12px rgba(0, 0, 0, 0.2));
+}
+
+.fighterName {
+  font-size: 20px;
+  font-weight: 700;
+  color: #2d3436;
+}
+
+.fighterPower {
+  font-size: 15px;
+  font-weight: 700;
+  color: #636e72;
+  background: #f0f0f0;
+  padding: 2px 10px;
+  border-radius: 10px;
+}
+
+.battlePower {
+  font-size: 32px;
+  font-weight: 900;
+  animation: powerPop 0.4s ease-out;
+}
+
+@keyframes powerPop {
+  from { transform: scale(0); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+.battlePowerWin {
+  color: #e17055;
+}
+
+.battlePowerLose {
+  color: #b2bec3;
+}
+
+.left {
+  transform: translateX(0);
+}
+
+.right {
+  transform: translateX(0);
+}
+
+.chargeLeft {
+  animation: chargeFromLeft var(--battle-duration) ease-in-out;
+}
+
+.chargeRight {
+  animation: chargeFromRight var(--battle-duration) ease-in-out;
+}
+
+@keyframes chargeFromLeft {
+  0% { transform: translateX(0) scale(1); }
+  40% { transform: translateX(-30px) scale(1.1); }
+  60% { transform: translateX(80px) scale(1.15); }
+  75% { transform: translateX(60px) scale(1); }
+  100% { transform: translateX(0) scale(1); }
+}
+
+@keyframes chargeFromRight {
+  0% { transform: translateX(0) scale(1); }
+  40% { transform: translateX(30px) scale(1.1); }
+  60% { transform: translateX(-80px) scale(1.15); }
+  75% { transform: translateX(-60px) scale(1); }
+  100% { transform: translateX(0) scale(1); }
+}
+
+.defeated {
+  opacity: 0.35;
+  transform: scale(0.85);
+  filter: grayscale(0.8);
+}
+
+.defeated .fighterImage {
+  filter: grayscale(0.8) drop-shadow(0 2px 4px rgba(0, 0, 0, 0.1));
+}
+
+.victorious {
+  animation: bounce 0.6s ease-in-out;
+}
+
+@keyframes bounce {
+  0% { transform: scale(1); }
+  30% { transform: scale(1.15); }
+  50% { transform: scale(0.95); }
+  70% { transform: scale(1.08); }
+  100% { transform: scale(1); }
+}
+
+.vsArea {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100px;
+  flex-shrink: 0;
+}
+
+.vs {
+  font-size: 48px;
+  font-weight: 900;
+  color: #e17055;
+  text-shadow: 2px 2px 0 #fdcb6e;
+  animation: vsPulse 0.8s ease-in-out infinite alternate;
+}
+
+@keyframes vsPulse {
+  from { transform: scale(1); }
+  to { transform: scale(1.15); }
+}
+
+.clashEffect {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: radial-gradient(circle, #fdcb6e 0%, #e17055 40%, transparent 70%);
+  animation: clashBurst var(--battle-duration) ease-out;
+}
+
+@keyframes clashBurst {
+  0% { transform: scale(0); opacity: 0; }
+  30% { transform: scale(0.3); opacity: 0.3; }
+  50% { transform: scale(1.5); opacity: 1; }
+  70% { transform: scale(2); opacity: 0.8; }
+  100% { transform: scale(0.5); opacity: 0; }
+}
+
+.winBadge {
+  font-size: 36px;
+  font-weight: 900;
+  color: #fff;
+  background: linear-gradient(135deg, #fdcb6e, #e17055);
+  padding: 8px 24px;
+  border-radius: 16px;
+  animation: badgePop 0.4s ease-out;
+  box-shadow: 0 4px 16px rgba(225, 112, 85, 0.4);
+}
+
+@keyframes badgePop {
+  from { transform: scale(0); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+.resultArea {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  animation: fadeIn 0.4s ease-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.resultText {
+  font-size: 28px;
+  font-weight: 700;
+  color: #2d3436;
+  margin: 0;
+}
+
+.nextButton {
+  font-size: 22px;
+  font-weight: 700;
+  color: #fff;
+  background: linear-gradient(135deg, #6c5ce7, #a29bfe);
+  border: none;
+  border-radius: 16px;
+  padding: 14px 40px;
+  min-height: 56px;
+  cursor: pointer;
+  box-shadow: 0 4px 16px rgba(108, 92, 231, 0.3);
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+
+.nextButton:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(108, 92, 231, 0.4);
+}
+
+.nextButton:active {
+  transform: translateY(0);
+}
+
+@media (max-width: 500px) {
+  .battleScene { padding: 12px 8px; gap: 20px; }
+  .arena { gap: 8px; min-height: 200px; }
+  .fighterImage { --icon-size: 90px; }
+  .fighterName { font-size: 15px; }
+  .fighterPower { font-size: 12px; }
+  .battlePower { font-size: 24px; }
+  .vs { font-size: 32px; }
+  .vsArea { width: 60px; }
+  .winBadge { font-size: 24px; padding: 6px 16px; }
+  .resultText { font-size: 22px; }
+  .nextButton { font-size: 18px; padding: 12px 32px; min-height: 48px; }
+}

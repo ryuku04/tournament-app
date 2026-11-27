@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#DFE6E9"/>
+      <stop offset="100%" stop-color="#B2BEC3"/>
+    </radialGradient>
+  </defs>
+  <circle cx="100" cy="100" r="90" fill="url(#bg)"/>
+  <!-- body (armored shell) -->
+  <ellipse cx="95" cy="120" rx="45" ry="28" fill="#636E72"/>
+  <!-- armor pattern -->
+  <circle cx="75" cy="110" r="8" fill="#7F8C8D" stroke="#576574" stroke-width="2"/>
+  <circle cx="95" cy="105" r="8" fill="#7F8C8D" stroke="#576574" stroke-width="2"/>
+  <circle cx="115" cy="110" r="8" fill="#7F8C8D" stroke="#576574" stroke-width="2"/>
+  <circle cx="85" cy="125" r="7" fill="#7F8C8D" stroke="#576574" stroke-width="2"/>
+  <circle cx="105" cy="125" r="7" fill="#7F8C8D" stroke="#576574" stroke-width="2"/>
+  <!-- spikes on sides -->
+  <path d="M50 115 L38 105 L52 118" fill="#576574"/>
+  <path d="M50 125 L35 125 L52 128" fill="#576574"/>
+  <path d="M140 115 L152 105 L138 118" fill="#576574"/>
+  <path d="M140 125 L155 125 L138 128" fill="#576574"/>
+  <!-- head -->
+  <ellipse cx="145" cy="118" rx="16" ry="12" fill="#636E72"/>
+  <!-- eye -->
+  <circle cx="150" cy="114" r="4" fill="white"/>
+  <circle cx="151" cy="114" r="2.5" fill="#2C3E50"/>
+  <!-- legs -->
+  <path d="M70 143 L65 168 L58 168 M65 168 L72 168" fill="none" stroke="#636E72" stroke-width="7" stroke-linecap="round"/>
+  <path d="M118 143 L123 168 L116 168 M123 168 L130 168" fill="none" stroke="#636E72" stroke-width="7" stroke-linecap="round"/>
+  <!-- tail with club -->
+  <path d="M50 125 Q25 120 18 130" fill="none" stroke="#636E72" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="16" cy="132" r="10" fill="#576574"/>
+</svg>

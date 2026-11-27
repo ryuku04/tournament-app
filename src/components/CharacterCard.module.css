@@ -1,0 +1,52 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.image {
+  border-radius: 50%;
+  object-fit: cover;
+  filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.15));
+}
+
+.name {
+  font-weight: 700;
+  color: #2d3436;
+  text-align: center;
+  line-height: 1.2;
+}
+
+.power {
+  font-size: 14px;
+  color: #636e72;
+  font-weight: 600;
+}
+
+.normal .image {
+  width: 100px;
+  height: 100px;
+}
+
+.normal .name {
+  font-size: 16px;
+}
+
+.large .image {
+  width: 150px;
+  height: 150px;
+}
+
+.large .name {
+  font-size: 22px;
+}
+
+.small .image {
+  width: 56px;
+  height: 56px;
+}
+
+.small .name {
+  font-size: 12px;
+}

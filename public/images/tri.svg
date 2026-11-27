@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#74B9FF"/>
+      <stop offset="100%" stop-color="#0984E3"/>
+    </radialGradient>
+  </defs>
+  <circle cx="100" cy="100" r="90" fill="url(#bg)"/>
+  <!-- frill -->
+  <ellipse cx="90" cy="80" rx="40" ry="35" fill="#0652DD"/>
+  <circle cx="75" cy="70" r="8" fill="#74B9FF"/>
+  <circle cx="105" cy="70" r="8" fill="#74B9FF"/>
+  <!-- head -->
+  <ellipse cx="100" cy="100" rx="30" ry="25" fill="#2E86DE"/>
+  <!-- horn (nose) -->
+  <path d="M128 95 L145 80 L130 100" fill="#FFC312"/>
+  <!-- horns (top) -->
+  <path d="M85 80 L70 55 L90 85" fill="#FFC312"/>
+  <path d="M105 80 L120 55 L108 85" fill="#FFC312"/>
+  <!-- eye -->
+  <circle cx="112" cy="93" r="5" fill="white"/>
+  <circle cx="114" cy="93" r="3" fill="#2C3E50"/>
+  <!-- beak -->
+  <path d="M125 100 L138 105 L125 110" fill="#1B4F72"/>
+  <!-- body -->
+  <ellipse cx="85" cy="130" rx="35" ry="25" fill="#2E86DE"/>
+  <!-- legs -->
+  <path d="M70 150 L65 175 L58 175 M65 175 L72 175" fill="none" stroke="#2E86DE" stroke-width="6" stroke-linecap="round"/>
+  <path d="M100 150 L105 175 L98 175 M105 175 L112 175" fill="none" stroke="#2E86DE" stroke-width="6" stroke-linecap="round"/>
+  <!-- tail -->
+  <path d="M55 135 Q35 130 25 140" fill="none" stroke="#2E86DE" stroke-width="7" stroke-linecap="round"/>
+</svg>

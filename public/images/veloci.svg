@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFEAA7"/>
+      <stop offset="100%" stop-color="#FDCB6E"/>
+    </radialGradient>
+  </defs>
+  <circle cx="100" cy="100" r="90" fill="url(#bg)"/>
+  <!-- body -->
+  <ellipse cx="90" cy="115" rx="30" ry="22" fill="#E17055"/>
+  <!-- head -->
+  <ellipse cx="130" cy="85" rx="20" ry="16" fill="#E17055"/>
+  <!-- snout -->
+  <path d="M145 85 L168 80 L165 90 L145 90" fill="#D35400"/>
+  <!-- teeth -->
+  <path d="M155 88 L158 92 L161 88" fill="white"/>
+  <path d="M148 88 L151 92 L154 88" fill="white"/>
+  <!-- eye -->
+  <circle cx="135" cy="80" r="5" fill="white"/>
+  <circle cx="137" cy="79" r="3" fill="#C0392B"/>
+  <circle cx="138" cy="78" r="1" fill="white"/>
+  <!-- arms -->
+  <path d="M110 105 L118 95 L125 100" fill="none" stroke="#E17055" stroke-width="3" stroke-linecap="round"/>
+  <!-- legs (long, fast runner) -->
+  <path d="M78 132 L70 165 L60 165 M70 165 L78 165" fill="none" stroke="#E17055" stroke-width="4" stroke-linecap="round"/>
+  <path d="M100 132 L108 165 L100 165 M108 165 L116 165" fill="none" stroke="#E17055" stroke-width="4" stroke-linecap="round"/>
+  <!-- big claw -->
+  <path d="M60 165 L55 158" fill="none" stroke="#C0392B" stroke-width="3" stroke-linecap="round"/>
+  <path d="M100 165 L95 158" fill="none" stroke="#C0392B" stroke-width="3" stroke-linecap="round"/>
+  <!-- tail -->
+  <path d="M62 118 Q35 105 25 118" fill="none" stroke="#E17055" stroke-width="5" stroke-linecap="round"/>
+</svg>

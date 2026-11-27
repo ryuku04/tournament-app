@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FF6B6B"/>
+      <stop offset="100%" stop-color="#D63031"/>
+    </radialGradient>
+  </defs>
+  <circle cx="100" cy="100" r="90" fill="url(#bg)"/>
+  <!-- body -->
+  <ellipse cx="95" cy="120" rx="35" ry="30" fill="#C0392B"/>
+  <!-- head -->
+  <ellipse cx="130" cy="85" rx="28" ry="22" fill="#C0392B"/>
+  <!-- jaw -->
+  <path d="M140 90 L165 95 L140 100 Z" fill="#922B21"/>
+  <!-- teeth -->
+  <path d="M140 92 L148 90 L142 95 L150 93 L144 98 L152 96 L140 100" fill="white" stroke="white" stroke-width="1"/>
+  <!-- eye -->
+  <circle cx="138" cy="80" r="5" fill="white"/>
+  <circle cx="140" cy="80" r="3" fill="#2C3E50"/>
+  <circle cx="141" cy="79" r="1" fill="white"/>
+  <!-- arms -->
+  <path d="M105 105 L95 115 L100 118" fill="none" stroke="#C0392B" stroke-width="4" stroke-linecap="round"/>
+  <path d="M100 108 L90 118 L95 121" fill="none" stroke="#C0392B" stroke-width="4" stroke-linecap="round"/>
+  <!-- legs -->
+  <path d="M85 145 L80 170 L75 170 M80 170 L88 170" fill="none" stroke="#C0392B" stroke-width="5" stroke-linecap="round"/>
+  <path d="M105 145 L110 170 L105 170 M110 170 L118 170" fill="none" stroke="#C0392B" stroke-width="5" stroke-linecap="round"/>
+  <!-- tail -->
+  <path d="M65 125 Q40 115 30 130" fill="none" stroke="#C0392B" stroke-width="8" stroke-linecap="round"/>
+</svg>
